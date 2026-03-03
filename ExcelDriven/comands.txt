@@ -1,0 +1,39 @@
+for allure project create new folder and select it
+then in terminal
+
+npm init playwright@latest
+
+npm install -g allure-commandline --save-dev
+
+allure --version
+
+npm install --save-dev allure-playwright
+
+in playwright.config.js
+
+reporter: [
+    ['list'],
+    ['allure-playwright']
+  ],
+  /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
+  use: {
+    headless: false,
+    screenshot: 'only-on-failure',
+    video: 'retain-on-failure'
+  },
+
+
+use only below, comment others
+
+projects: [
+    {
+      name: 'chromium',
+      use: { ...devices['Desktop Chrome'] },
+    }
+
+
+create your test and run using
+npx playwright test
+
+check report using
+allure generate --single-file allure-results --clean -o ./allure-reports

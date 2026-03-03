@@ -1,0 +1,3 @@
+promt2
+
+Open https://opensource-demo.orangehrmlive.com/web/index.php/auth/login in a session and log in using Admin with the test password as admin123 and capture a screenshot then click on Admin tab on the left hand side and capture a screenshot and directly close the browser. Generate a complete Playwright test that reproduces this login-admin flow exactly as executed. executed. dont wait for 'networkidle' throughout the test

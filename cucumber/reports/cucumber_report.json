@@ -1,0 +1,420 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality;successful-login",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Successful login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2939096599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I navigate to the login page using url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'",
+            "match": {
+              "location": "features\\step-definitions\\example.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4465698699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with valid credentials username 'admin' and password 'admin123'",
+            "match": {
+              "location": "features\\step-definitions\\example.steps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3626062299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should see the dashboard",
+            "match": {
+              "location": "features\\step-definitions\\example.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2044855700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1292987500
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login functionality",
+    "tags": [],
+    "uri": "features\\example.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "testerbud;testerbudtest",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "testerbudTest",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2904456700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the page using url 'https://testerbud.com/practice-forms'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2707574800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I select country of residence 'United Kingdom'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 191059700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "The selected value in country of residence dropdown is 'United Kingdom'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4555500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I select Title 'Mr.'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 22121500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "The selected Title is 'Mr.'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4244399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "I enter first name 'Munna'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17020400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "The selected first name is 'Munna'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5608400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I enter last name 'michael'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18495200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "The selected last name is 'michael'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5719399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "I enter date of birth '2020-02-02'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 133661799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "The selected date of birth is '2020-02-02'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8034499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I enter date of joining '32/13/2344'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:52"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 72989000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "The selected date of joining is '32/13/2344'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3573799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "I enter email address 'something@hotmail.com'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:60"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 52723900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "The selected email address is 'something@hotmail.com'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:63"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9228699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "I select phone country code '+91'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:68"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 53743800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "The selected phone country code is '+91'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:71"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15317800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1253243699
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@testBudForm",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "testerbud",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "testerbud",
+    "tags": [],
+    "uri": "features\\testBudForm.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "homepage-functionality;homepage-testerbud",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "HomePage TesterBud",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2768258999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I navigate to the E-commerce page using url 'https://testerbud.com/practice-ecommerece-website'",
+            "match": {
+              "location": "features\\step-definitions\\testerBud.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2598959200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I scrolldown and click on Back to homepage CTA",
+            "match": {
+              "location": "features\\step-definitions\\testerBud.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 428505099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should see TesterBud homepage and click fight CTA",
+            "match": {
+              "location": "features\\step-definitions\\testerBud.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1497334300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1145488199
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "homepage-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "HomePage functionality",
+    "tags": [],
+    "uri": "features\\testerBud.feature"
+  }
+]

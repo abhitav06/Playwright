@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2057","excelReader_test","chromium","2025-12-15","passed","2025-12-15","","excelReader.spec.js","",""
+"","48","excelDriven","chromium","2025-12-15","failed","2025-12-15","","excelReader.spec.js","",""
+"","6911","has title1","chromium","2025-12-15","passed","2025-12-15","","jsonReader.spec.js","",""
+"","4784","ExcelDrivenLogin","chromium","2025-12-21","passed","2025-12-21","","testScript\sauceTestScript.spec.js","",""
+"","5144","excelReader_test","chromium","2025-12-15","passed","2025-12-15","excelDriven","excelReader.spec.js","",""
+"","5906","has title","chromium","2025-12-15","passed","2025-12-15","","jsonReader.spec.js","",""
+"","14905","shadow DOM test","chromium","2025-12-15","failed","2025-12-15","Excel Data Driven Test","shadowTest.spec.js","",""

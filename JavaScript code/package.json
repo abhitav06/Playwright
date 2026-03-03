@@ -1,0 +1,17 @@
+{
+  "name": "javascript-code",
+  "version": "1.0.0",
+  "description": "",
+  "main": "test.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.3"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}

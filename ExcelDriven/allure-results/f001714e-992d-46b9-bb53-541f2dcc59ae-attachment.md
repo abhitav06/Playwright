@@ -1,0 +1,287 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic:
+    - complementary [ref=e4]:
+      - navigation "Sidepanel" [ref=e5]:
+        - generic [ref=e6]:
+          - link "client brand banner" [ref=e7] [cursor=pointer]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=e9]
+          - text: 
+        - generic [ref=e10]:
+          - generic [ref=e11]:
+            - generic [ref=e12]:
+              - textbox "Search" [ref=e15]
+              - button "" [ref=e16] [cursor=pointer]:
+                - generic [ref=e17]: 
+            - separator [ref=e18]
+          - list [ref=e19]:
+            - listitem [ref=e20]:
+              - link "Admin" [ref=e21] [cursor=pointer]:
+                - /url: /web/index.php/admin/viewAdminModule
+                - generic [ref=e24]: Admin
+            - listitem [ref=e25]:
+              - link "PIM" [ref=e26] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewPimModule
+                - generic [ref=e40]: PIM
+            - listitem [ref=e41]:
+              - link "Leave" [ref=e42] [cursor=pointer]:
+                - /url: /web/index.php/leave/viewLeaveModule
+                - generic [ref=e45]: Leave
+            - listitem [ref=e46]:
+              - link "Time" [ref=e47] [cursor=pointer]:
+                - /url: /web/index.php/time/viewTimeModule
+                - generic [ref=e53]: Time
+            - listitem [ref=e54]:
+              - link "Recruitment" [ref=e55] [cursor=pointer]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+                - generic [ref=e61]: Recruitment
+            - listitem [ref=e62]:
+              - link "My Info" [ref=e63] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewMyDetails
+                - generic [ref=e69]: My Info
+            - listitem [ref=e70]:
+              - link "Performance" [ref=e71] [cursor=pointer]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+                - generic [ref=e79]: Performance
+            - listitem [ref=e80]:
+              - link "Dashboard" [ref=e81] [cursor=pointer]:
+                - /url: /web/index.php/dashboard/index
+                - generic [ref=e84]: Dashboard
+            - listitem [ref=e85]:
+              - link "Directory" [ref=e86] [cursor=pointer]:
+                - /url: /web/index.php/directory/viewDirectory
+                - generic [ref=e89]: Directory
+            - listitem [ref=e90]:
+              - link "Maintenance" [ref=e91] [cursor=pointer]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+                - generic [ref=e95]: Maintenance
+            - listitem [ref=e96]:
+              - link "Claim" [ref=e97] [cursor=pointer]:
+                - /url: /web/index.php/claim/viewClaimModule
+                - img [ref=e100]
+                - generic [ref=e104]: Claim
+            - listitem [ref=e105]:
+              - link "Buzz" [ref=e106] [cursor=pointer]:
+                - /url: /web/index.php/buzz/viewBuzz
+                - generic [ref=e109]: Buzz
+    - banner [ref=e110]:
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - text: 
+          - heading "PIM" [level=6] [ref=e114]
+        - link "Upgrade" [ref=e116]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=e117] [cursor=pointer]: Upgrade
+        - list [ref=e123]:
+          - listitem [ref=e124]:
+            - generic [ref=e125] [cursor=pointer]:
+              - img "profile picture" [ref=e126]
+              - paragraph [ref=e127]: Test 60 LastNameTest
+              - generic [ref=e128]: 
+      - navigation "Topbar Menu" [ref=e130]:
+        - list [ref=e131]:
+          - button "" [ref=e133] [cursor=pointer]:
+            - generic [ref=e134]: 
+  - generic [ref=e135]:
+    - generic [ref=e139]:
+      - generic [ref=e140]:
+        - generic [ref=e141]:
+          - heading "Test 60 LastNameTest" [level=6] [ref=e143]
+          - img "profile picture" [ref=e146] [cursor=pointer]
+        - tablist [ref=e147]:
+          - tab "Personal Details" [ref=e148]:
+            - link "Personal Details" [ref=e149] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewPersonalDetails/empNumber/7
+          - tab "Contact Details" [ref=e150]:
+            - link "Contact Details" [ref=e151] [cursor=pointer]:
+              - /url: /web/index.php/pim/contactDetails/empNumber/7
+          - tab "Emergency Contacts" [ref=e152]:
+            - link "Emergency Contacts" [ref=e153] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewEmergencyContacts/empNumber/7
+          - tab "Dependents" [ref=e154]:
+            - link "Dependents" [ref=e155] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewDependents/empNumber/7
+          - tab "Immigration" [ref=e156]:
+            - link "Immigration" [ref=e157] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewImmigration/empNumber/7
+          - tab "Job" [ref=e158]:
+            - link "Job" [ref=e159] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewJobDetails/empNumber/7
+          - tab "Salary" [ref=e160]:
+            - link "Salary" [ref=e161] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewSalaryList/empNumber/7
+          - tab "Report-to" [ref=e162]:
+            - link "Report-to" [ref=e163] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewReportToDetails/empNumber/7
+          - tab "Qualifications" [ref=e164]:
+            - link "Qualifications" [ref=e165] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewQualifications/empNumber/7
+          - tab "Memberships" [ref=e166]:
+            - link "Memberships" [ref=e167] [cursor=pointer]:
+              - /url: /web/index.php/pim/viewMemberships/empNumber/7
+      - generic [ref=e168]:
+        - generic [ref=e169]:
+          - heading "Personal Details" [level=6] [ref=e170]
+          - separator [ref=e171]
+          - generic [ref=e172]:
+            - generic [ref=e176]:
+              - generic [ref=e178]: Employee Full Name*
+              - generic [ref=e179]:
+                - textbox "First Name" [ref=e182]: John
+                - textbox "Middle Name" [ref=e185]: akhil
+                - textbox "Last Name" [ref=e188]: Jamdade
+            - separator [ref=e189]
+            - generic [ref=e190]:
+              - generic [ref=e191]:
+                - generic [ref=e193]:
+                  - generic [ref=e195]: Employee Id
+                  - textbox [ref=e197]: EmployeeId
+                - generic [ref=e199]:
+                  - generic [ref=e201]: Other Id
+                  - textbox [ref=e203]: OtherIdTest
+              - generic [ref=e204]:
+                - generic [ref=e206]:
+                  - generic [ref=e208]: Driver's License Number
+                  - textbox [ref=e210]: "5555"
+                - generic [ref=e212]:
+                  - generic [ref=e214]: License Expiry Date
+                  - generic [ref=e217]:
+                    - textbox "yyyy-mm-dd" [ref=e218]: 2026-08-02
+                    - generic [ref=e219] [cursor=pointer]: 
+            - separator [ref=e220]
+            - generic [ref=e221]:
+              - generic [ref=e222]:
+                - generic [ref=e224]:
+                  - generic [ref=e226]: Nationality
+                  - generic [ref=e229] [cursor=pointer]:
+                    - generic [ref=e230]: Bahamian
+                    - generic [ref=e232]: 
+                - generic [ref=e234]:
+                  - generic [ref=e236]: Marital Status
+                  - generic [ref=e239] [cursor=pointer]:
+                    - generic [ref=e240]: Married
+                    - generic [ref=e242]: 
+              - generic [ref=e243]:
+                - generic [ref=e245]:
+                  - generic [ref=e247]: Date of Birth
+                  - generic [ref=e250]:
+                    - textbox "yyyy-mm-dd" [ref=e251]: 1998-07-07
+                    - generic [ref=e252] [cursor=pointer]: 
+                - generic [ref=e254]:
+                  - generic [ref=e256]: Gender
+                  - generic [ref=e257]:
+                    - generic [ref=e261] [cursor=pointer]:
+                      - radio "Male" [ref=e262]
+                      - text: Male
+                    - generic [ref=e267] [cursor=pointer]:
+                      - radio "Female" [checked] [ref=e268]
+                      - text: Female
+            - separator [ref=e270]
+            - generic [ref=e271]:
+              - paragraph [ref=e272]: "* Required"
+              - button "Save" [ref=e273] [cursor=pointer]
+        - generic [ref=e274]:
+          - separator [ref=e275]
+          - generic [ref=e276]:
+            - heading "Custom Fields" [level=6] [ref=e277]
+            - separator [ref=e278]
+            - generic [ref=e279]:
+              - generic [ref=e281]:
+                - generic [ref=e283]:
+                  - generic [ref=e285]: Automation Badge ID
+                  - textbox [ref=e287]
+                - generic [ref=e289]:
+                  - generic [ref=e291]: Blood Type
+                  - generic [ref=e294] [cursor=pointer]:
+                    - generic [ref=e295]: AB+
+                    - generic [ref=e297]: 
+                - generic [ref=e299]:
+                  - generic [ref=e301]: Test_Field
+                  - textbox [ref=e303]: "445"
+              - separator [ref=e304]
+              - button "Save" [ref=e306] [cursor=pointer]
+        - generic [ref=e307]:
+          - separator [ref=e308]
+          - generic [ref=e310]:
+            - heading "Attachments" [level=6] [ref=e311]
+            - button " Add" [ref=e312] [cursor=pointer]:
+              - generic [ref=e313]: 
+              - text: Add
+          - generic [ref=e314]:
+            - separator [ref=e315]
+            - generic [ref=e317]: (2) Records Found
+          - table [ref=e319]:
+            - rowgroup [ref=e320]:
+              - row " File Name Description Size Type Date Added Added By Actions" [ref=e321]:
+                - columnheader "" [ref=e322]:
+                  - generic [ref=e324] [cursor=pointer]:
+                    - checkbox "" [ref=e325]
+                    - generic [ref=e327]: 
+                - columnheader "File Name" [ref=e328]
+                - columnheader "Description" [ref=e329]
+                - columnheader "Size" [ref=e330]
+                - columnheader "Type" [ref=e331]
+                - columnheader "Date Added" [ref=e332]
+                - columnheader "Added By" [ref=e333]
+                - columnheader "Actions" [ref=e334]
+            - rowgroup [ref=e335]:
+              - row " test.png test 53.16 kB image/png 2024-02-06 Admin   " [ref=e337]:
+                - cell "" [ref=e338]:
+                  - generic [ref=e341] [cursor=pointer]:
+                    - checkbox "" [ref=e342]
+                    - generic [ref=e344]: 
+                - cell "test.png" [ref=e345]:
+                  - generic [ref=e346]: test.png
+                - cell "test" [ref=e347]:
+                  - generic [ref=e348]: test
+                - cell "53.16 kB" [ref=e349]:
+                  - generic [ref=e350]: 53.16 kB
+                - cell "image/png" [ref=e351]:
+                  - generic [ref=e352]: image/png
+                - cell "2024-02-06" [ref=e353]:
+                  - generic [ref=e354]: 2024-02-06
+                - cell "Admin" [ref=e355]:
+                  - generic [ref=e356]: Admin
+                - cell "  " [ref=e357]:
+                  - generic [ref=e358]:
+                    - button "" [ref=e359] [cursor=pointer]:
+                      - generic [ref=e360]: 
+                    - button "" [ref=e361] [cursor=pointer]:
+                      - generic [ref=e362]: 
+                    - button "" [ref=e363] [cursor=pointer]:
+                      - generic [ref=e364]: 
+              - row " JD_QA_tester .pdf 159.55 kB application/pdf 2025-12-26 Admin   " [ref=e366]:
+                - cell "" [ref=e367]:
+                  - generic [ref=e370] [cursor=pointer]:
+                    - checkbox "" [ref=e371]
+                    - generic [ref=e373]: 
+                - cell "JD_QA_tester .pdf" [ref=e374]:
+                  - generic [ref=e375]: JD_QA_tester .pdf
+                - cell [ref=e376]
+                - cell "159.55 kB" [ref=e377]:
+                  - generic [ref=e378]: 159.55 kB
+                - cell "application/pdf" [ref=e379]:
+                  - generic [ref=e380]: application/pdf
+                - cell "2025-12-26" [ref=e381]:
+                  - generic [ref=e382]: 2025-12-26
+                - cell "Admin" [ref=e383]:
+                  - generic [ref=e384]: Admin
+                - cell "  " [ref=e385]:
+                  - generic [ref=e386]:
+                    - button "" [ref=e387] [cursor=pointer]:
+                      - generic [ref=e388]: 
+                    - button "" [ref=e389] [cursor=pointer]:
+                      - generic [ref=e390]: 
+                    - button "" [ref=e391] [cursor=pointer]:
+                      - generic [ref=e392]: 
+    - generic [ref=e393]:
+      - paragraph [ref=e394]: OrangeHRM OS 5.8
+      - paragraph [ref=e395]:
+        - text: © 2005 - 2025
+        - link "OrangeHRM, Inc" [ref=e396] [cursor=pointer]:
+          - /url: http://www.orangehrm.com
+        - text: . All rights reserved.
+```

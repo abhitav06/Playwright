@@ -1,0 +1,361 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - link [ref=e8] [cursor=pointer]:
+      - /url: http://www.automationpractice.pl/
+    - generic [ref=e11]:
+      - navigation:
+        - link "Sign in" [ref=e13] [cursor=pointer]:
+          - /url: http://www.automationpractice.pl/index.php?controller=my-account
+        - link "Contact us" [ref=e15] [cursor=pointer]:
+          - /url: http://www.automationpractice.pl/index.php?controller=contact
+        - generic [ref=e16]:
+          - generic [ref=e17]: 
+          - text: "Call us now:"
+          - strong [ref=e18]: 0123-456-789
+    - generic [ref=e21]:
+      - link "My Shop" [ref=e23] [cursor=pointer]:
+        - /url: http://www.automationpractice.pl/
+        - img "My Shop" [ref=e24]
+      - generic [ref=e26]:
+        - textbox "Search" [ref=e27]: T-shirts
+        - button "" [ref=e28] [cursor=pointer]
+      - generic [ref=e30]:
+        - link " Cart (empty) " [ref=e31] [cursor=pointer]:
+          - /url: http://www.automationpractice.pl/index.php?controller=order
+        - text: 
+      - text:    
+      - list [ref=e33]:
+        - listitem [ref=e34]:
+          - link "Women" [ref=e35] [cursor=pointer]:
+            - /url: http://www.automationpractice.pl/index.php?id_category=3&controller=category
+          - text:     
+        - listitem [ref=e36]:
+          - link "Dresses" [ref=e37] [cursor=pointer]:
+            - /url: http://www.automationpractice.pl/index.php?id_category=8&controller=category
+        - listitem [ref=e38]:
+          - link "T-shirts" [ref=e39] [cursor=pointer]:
+            - /url: http://www.automationpractice.pl/index.php?id_category=5&controller=category
+        - listitem [ref=e40]:
+          - link "Blog" [ref=e41] [cursor=pointer]:
+            - /url: http://www.prestashop.com/blog/
+  - generic [ref=e43]:
+    - generic [ref=e44]:
+      - link ".  ." [ref=e45] [cursor=pointer]:
+        - /url: http://www.automationpractice.pl/
+        - text: .
+        - generic [ref=e46]: 
+        - text: .
+      - generic [ref=e47]: ">"
+      - text: Search
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - heading "Top sellers" [level=4] [ref=e53]:
+            - link "Top sellers" [ref=e54] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?controller=best-sales
+          - generic [ref=e55]:
+            - list [ref=e56]:
+              - listitem [ref=e57]:
+                - link [ref=e58] [cursor=pointer]:
+                  - /url: http://www.automationpractice.pl/index.php?id_product=2&controller=product
+                - generic [ref=e59]:
+                  - heading "Blouse" [level=5] [ref=e60]:
+                    - link "Blouse" [ref=e61] [cursor=pointer]:
+                      - /url: http://www.automationpractice.pl/index.php?id_product=2&controller=product
+                  - paragraph [ref=e62]: Short sleeved blouse with feminine draped sleeve detail.
+                  - generic [ref=e63]: $27.00
+              - listitem [ref=e64]:
+                - link [ref=e65] [cursor=pointer]:
+                  - /url: http://www.automationpractice.pl/index.php?id_product=1&controller=product
+                - generic [ref=e66]:
+                  - heading "Faded Short Sleeve T-shirts" [level=5] [ref=e67]:
+                    - link "Faded Short Sleeve T-shirts" [ref=e68] [cursor=pointer]:
+                      - /url: http://www.automationpractice.pl/index.php?id_product=1&controller=product
+                  - paragraph [ref=e69]: Faded short sleeve t-shirt with high neckline. Soft and stretchy...
+                  - generic [ref=e70]: $16.51
+              - listitem [ref=e71]:
+                - link [ref=e72] [cursor=pointer]:
+                  - /url: http://www.automationpractice.pl/index.php?id_product=3&controller=product
+                - generic [ref=e73]:
+                  - heading "Printed Dress" [level=5] [ref=e74]:
+                    - link "Printed Dress" [ref=e75] [cursor=pointer]:
+                      - /url: http://www.automationpractice.pl/index.php?id_product=3&controller=product
+                  - paragraph [ref=e76]: 100% cotton double printed dress. Black and white striped top and orange...
+                  - generic [ref=e77]: $26.00
+              - listitem [ref=e78]:
+                - link [ref=e79] [cursor=pointer]:
+                  - /url: http://www.automationpractice.pl/index.php?id_product=6&controller=product
+                - generic [ref=e80]:
+                  - heading "Printed Summer Dress" [level=5] [ref=e81]:
+                    - link "Printed Summer Dress" [ref=e82] [cursor=pointer]:
+                      - /url: http://www.automationpractice.pl/index.php?id_product=6&controller=product
+                  - paragraph [ref=e83]: Sleeveless knee-length chiffon dress. V-neckline with elastic under the...
+                  - generic [ref=e84]: $30.50
+              - listitem [ref=e85]:
+                - link [ref=e86] [cursor=pointer]:
+                  - /url: http://www.automationpractice.pl/index.php?id_product=7&controller=product
+                - generic [ref=e87]:
+                  - heading "Printed Chiffon Dress" [level=5] [ref=e88]:
+                    - link "Printed Chiffon Dress" [ref=e89] [cursor=pointer]:
+                      - /url: http://www.automationpractice.pl/index.php?id_product=7&controller=product
+                  - paragraph [ref=e90]: Printed chiffon knee length dress with tank straps. Deep v-neckline.
+                  - generic [ref=e91]: $16.40
+              - listitem [ref=e92]:
+                - link [ref=e93] [cursor=pointer]:
+                  - /url: http://www.automationpractice.pl/index.php?id_product=5&controller=product
+                - generic [ref=e94]:
+                  - heading "Printed Summer Dress" [level=5] [ref=e95]:
+                    - link "Printed Summer Dress" [ref=e96] [cursor=pointer]:
+                      - /url: http://www.automationpractice.pl/index.php?id_product=5&controller=product
+                  - paragraph [ref=e97]: Long printed dress with thin adjustable straps. V-neckline and wiring...
+                  - generic [ref=e98]: $28.98
+            - link "All best sellers " [ref=e100] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?controller=best-sales
+              - generic [ref=e101]:
+                - text: All best sellers
+                - generic [ref=e102]: 
+        - generic [ref=e103]:
+          - heading "Categories" [level=2] [ref=e104]
+          - list [ref=e106]:
+            - listitem [ref=e107]:
+              - generic [ref=e108] [cursor=pointer]: 
+              - link "Women" [ref=e109] [cursor=pointer]:
+                - /url: http://www.automationpractice.pl/index.php?id_category=3&controller=category
+              - text:         
+        - generic [ref=e110]:
+          - paragraph [ref=e111]:
+            - link "Information" [ref=e112] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?id_cms_category=1&controller=cms
+          - list [ref=e114]:
+            - listitem [ref=e115]:
+              - link " Delivery" [ref=e116] [cursor=pointer]:
+                - /url: http://www.automationpractice.pl/index.php?id_cms=1&controller=cms
+            - listitem [ref=e117]:
+              - link " Legal Notice" [ref=e118] [cursor=pointer]:
+                - /url: http://www.automationpractice.pl/index.php?id_cms=2&controller=cms
+            - listitem [ref=e119]:
+              - link " Terms and conditions of use" [ref=e120] [cursor=pointer]:
+                - /url: http://www.automationpractice.pl/index.php?id_cms=3&controller=cms
+            - listitem [ref=e121]:
+              - link " About us" [ref=e122] [cursor=pointer]:
+                - /url: http://www.automationpractice.pl/index.php?id_cms=4&controller=cms
+            - listitem [ref=e123]:
+              - link " Secure payment" [ref=e124] [cursor=pointer]:
+                - /url: http://www.automationpractice.pl/index.php?id_cms=5&controller=cms
+            - listitem [ref=e125]:
+              - link " Our stores" [ref=e126] [cursor=pointer]:
+                - /url: http://www.automationpractice.pl/index.php?controller=stores
+        - generic [ref=e127]:
+          - paragraph [ref=e128]:
+            - link "Manufacturers" [ref=e129] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?controller=manufacturer
+          - generic [ref=e130]:
+            - list [ref=e131]:
+              - listitem [ref=e132]:
+                - link " Fashion Manufacturer" [ref=e133] [cursor=pointer]:
+                  - /url: http://www.automationpractice.pl/index.php?id_manufacturer=1&controller=manufacturer
+            - generic [ref=e136]:
+              - generic [ref=e137] [cursor=pointer]: All manufacturers
+              - combobox [ref=e138]:
+                - option "All manufacturers" [selected]
+                - option "Fashion Manufacturer"
+        - generic [ref=e139]:
+          - paragraph [ref=e140]:
+            - link "Specials" [ref=e141] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?controller=prices-drop
+          - generic [ref=e142]:
+            - list [ref=e143]:
+              - listitem [ref=e144]:
+                - link "Printed Summer Dress" [ref=e145] [cursor=pointer]:
+                  - /url: http://www.automationpractice.pl/index.php?id_product=5&controller=product
+                  - img "Printed Summer Dress" [ref=e146]
+                - generic [ref=e147]:
+                  - heading "Printed Summer Dress" [level=5] [ref=e148]:
+                    - link "Printed Summer Dress" [ref=e149] [cursor=pointer]:
+                      - /url: http://www.automationpractice.pl/index.php?id_product=5&controller=product
+                  - paragraph [ref=e150]: Long printed dress with thin...
+                  - generic [ref=e151]:
+                    - text: $28.98
+                    - generic [ref=e152]: "-5%"
+                    - text: $30.51
+            - link "All specials " [ref=e154] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?controller=prices-drop
+              - generic [ref=e155]:
+                - text: All specials
+                - generic [ref=e156]: 
+        - generic [ref=e157]:
+          - paragraph [ref=e158]:
+            - link "Our stores" [ref=e159] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?controller=stores
+          - generic [ref=e160]:
+            - paragraph [ref=e161]:
+              - link "Our stores" [ref=e162] [cursor=pointer]:
+                - /url: http://www.automationpractice.pl/index.php?controller=stores
+                - img "Our stores" [ref=e163]
+            - link "Discover our stores " [ref=e165] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?controller=stores
+              - generic [ref=e166]:
+                - text: Discover our stores
+                - generic [ref=e167]: 
+        - generic [ref=e168]:
+          - paragraph [ref=e169]:
+            - link "Suppliers" [ref=e170] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?controller=supplier
+          - generic [ref=e171]:
+            - list [ref=e172]:
+              - listitem [ref=e173]:
+                - link " Fashion Supplier" [ref=e174] [cursor=pointer]:
+                  - /url: http://www.automationpractice.pl/index.php?id_supplier=1&controller=supplier
+            - generic [ref=e177]:
+              - generic [ref=e178] [cursor=pointer]: All suppliers
+              - combobox [ref=e179]:
+                - option "All suppliers" [selected]
+                - option "Fashion Supplier"
+      - generic [ref=e180]:
+        - heading "Search \"T-shirts\" 1 result has been found." [level=1] [ref=e181]:
+          - text: Search "T-shirts"
+          - generic [ref=e182]: 1 result has been found.
+        - generic [ref=e183]:
+          - generic [ref=e184]:
+            - list [ref=e185]:
+              - listitem [ref=e186]: "View:"
+              - listitem [ref=e187]:
+                - link " Grid" [ref=e188]:
+                  - /url: "#"
+                  - generic [ref=e189]: 
+                  - text: Grid
+              - listitem [ref=e190]:
+                - link " List" [ref=e191] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e192]: 
+                  - text: List
+            - generic [ref=e193]:
+              - generic:
+                - generic [ref=e194]: Sort by
+                - generic [ref=e195]:
+                  - generic [ref=e196] [cursor=pointer]: "--"
+                  - combobox "Sort by" [ref=e197]:
+                    - option "--" [selected]
+                    - 'option "Price: Lowest first"'
+                    - 'option "Price: Highest first"'
+                    - 'option "Product Name: A to Z"'
+                    - 'option "Product Name: Z to A"'
+                    - option "In stock"
+                    - 'option "Reference: Lowest first"'
+                    - 'option "Reference: Highest first"'
+          - generic [ref=e198]:
+            - generic [ref=e199]:
+              - button "Compare (0) " [disabled]:
+                - generic:
+                  - text: Compare (
+                  - strong: "0"
+                  - text: )
+                  - generic: 
+            - generic [ref=e200]: Showing 1 - 1 of 1 item
+        - list [ref=e201]:
+          - listitem [ref=e202]:
+            - generic [ref=e203]:
+              - generic [ref=e205]:
+                - link "Faded Short Sleeve T-shirts" [ref=e206] [cursor=pointer]:
+                  - /url: http://www.automationpractice.pl/index.php?id_product=1&controller=product&search_query=T-shirts&results=1
+                  - img "Faded Short Sleeve T-shirts" [ref=e207]
+                - text: 
+              - generic [ref=e208]:
+                - heading "Faded Short Sleeve T-shirts" [level=5] [ref=e209]:
+                  - link "Faded Short Sleeve T-shirts" [ref=e210] [cursor=pointer]:
+                    - /url: http://www.automationpractice.pl/index.php?id_product=1&controller=product&search_query=T-shirts&results=1
+                - generic [ref=e212]: $16.51
+                - list [ref=e214]:
+                  - listitem [ref=e215]:
+                    - link [ref=e216] [cursor=pointer]:
+                      - /url: http://www.automationpractice.pl/index.php?id_product=1&controller=product#/size-s/color-orange
+                  - listitem [ref=e217]:
+                    - link [ref=e218] [cursor=pointer]:
+                      - /url: http://www.automationpractice.pl/index.php?id_product=1&controller=product#/size-s/color-blue
+                - generic [ref=e220]: Out of stock
+              - text: 
+        - generic [ref=e222]:
+          - generic [ref=e223]:
+            - button "Compare (0) " [disabled]:
+              - generic:
+                - text: Compare (
+                - strong: "0"
+                - text: )
+                - generic: 
+          - generic [ref=e224]: Showing 1 - 1 of 1 item
+  - contentinfo [ref=e226]:
+    - generic [ref=e227]:
+      - generic [ref=e228]:
+        - heading "Newsletter" [level=4] [ref=e229] [cursor=pointer]
+        - generic [ref=e232]:
+          - textbox [ref=e233]: Enter your e-mail
+          - button "" [ref=e234] [cursor=pointer]
+      - generic [ref=e235]:
+        - list [ref=e236]:
+          - listitem [ref=e237]:
+            - link "" [ref=e238] [cursor=pointer]:
+              - /url: http://www.facebook.com/prestashop
+          - listitem [ref=e239]:
+            - link "" [ref=e240] [cursor=pointer]:
+              - /url: http://www.twitter.com/prestashop
+          - listitem [ref=e241]:
+            - link "" [ref=e242] [cursor=pointer]:
+              - /url: http://www.prestashop.com/blog/en/feed/
+        - heading "Follow us" [level=4] [ref=e243] [cursor=pointer]
+      - generic [ref=e245]:
+        - heading "Categories" [level=4] [ref=e246] [cursor=pointer]
+        - list [ref=e249]:
+          - listitem [ref=e250]:
+            - link "Women" [ref=e251] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?id_category=3&controller=category
+      - generic [ref=e252]:
+        - heading "Information" [level=4] [ref=e253] [cursor=pointer]
+        - list [ref=e254]:
+          - listitem [ref=e255]:
+            - link "Our stores" [ref=e256] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?controller=stores
+          - listitem [ref=e257]:
+            - link "Terms and conditions of use" [ref=e258] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?id_cms=3&controller=cms
+          - listitem [ref=e259]:
+            - link "About us" [ref=e260] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?id_cms=4&controller=cms
+      - generic [ref=e262]:
+        - text: © 2014
+        - link "Ecommerce software by PrestaShop™" [ref=e263] [cursor=pointer]:
+          - /url: http://www.prestashop.com
+      - generic [ref=e264]:
+        - heading "My account" [level=4] [ref=e265] [cursor=pointer]:
+          - link "My account" [ref=e266]:
+            - /url: http://www.automationpractice.pl/index.php?controller=my-account
+        - list [ref=e268]:
+          - listitem [ref=e269]:
+            - link "My orders" [ref=e270] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?controller=history
+          - listitem [ref=e271]:
+            - link "My credit slips" [ref=e272] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?controller=order-slip
+          - listitem [ref=e273]:
+            - link "My addresses" [ref=e274] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?controller=addresses
+          - listitem [ref=e275]:
+            - link "My personal info" [ref=e276] [cursor=pointer]:
+              - /url: http://www.automationpractice.pl/index.php?controller=identity
+      - generic [ref=e278]:
+        - heading "Store Information" [level=4] [ref=e279] [cursor=pointer]
+        - list [ref=e280]:
+          - listitem [ref=e281]:
+            - generic [ref=e282]: 
+            - text: My Company, 42 avenue des Champs Elysées 75000 Paris France
+          - listitem [ref=e283]:
+            - generic [ref=e284]: 
+            - text: "Call us now: 0123-456-789"
+          - listitem [ref=e285]:
+            - generic [ref=e286]: 
+            - text: "Email:"
+            - link "sales@yourcompany.com" [ref=e288] [cursor=pointer]:
+              - /url: mailto:%73%61%6c%65%73@%79%6f%75%72%63%6f%6d%70%61%6e%79.%63%6f%6d
+```

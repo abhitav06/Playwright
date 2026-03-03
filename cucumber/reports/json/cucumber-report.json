@@ -1,0 +1,318 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "testerbud;testerbudtest",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "testerbudTest",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 707072599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the page using url 'https://testerbud.com/practice-forms'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1988024100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I select country of residence 'United Kingdom'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 912112500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "The selected value in country of residence dropdown is 'United Kingdom'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5613999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I select Title 'Mr.'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 25243600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "The selected Title is 'Mr.'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3960099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "I enter first name 'Munna'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23090000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "The selected first name is 'Munna'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11679599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I enter last name 'michael'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24144800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "The selected last name is 'michael'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8489999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "I enter date of birth '2020-02-02'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 120439400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "The selected date of birth is '2020-02-02'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12227899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I enter date of joining '32/13/2344'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:52"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 42813500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "The selected date of joining is '32/13/2344'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4088800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "I enter email address 'something@hotmail.com'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:60"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23871799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "The selected email address is 'something@hotmail.com'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:63"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5618400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "I select phone country code '+91'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:68"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 26266599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "The selected phone country code is '+91'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:71"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3258599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 22,
+            "name": "I enter phone number '999888222'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:77"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23896999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 23,
+            "name": "The selected phone number is '999888222'",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:80"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5789499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 24,
+            "name": "I select communication method",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:85"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 397547799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 25,
+            "name": "The selected communication method is",
+            "match": {
+              "location": "features\\step-definitions\\testBudForm.steps.js:88"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2010349099
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 992976899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@testBudForm",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "testerbud",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "testerbud",
+    "tags": [],
+    "uri": "features\\testBudForm.feature"
+  }
+]

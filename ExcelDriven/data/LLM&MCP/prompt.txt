@@ -1,0 +1,4 @@
+Generate a Playwright test for the following scenario:
+1. Navigate to http://www.automationpractice.pl/index.php
+2. Search for 'T-shirts'
+3. Verify the "Faded Short Sleeve T-shirts" in the list.

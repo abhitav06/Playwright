@@ -1,0 +1,14 @@
+cucumber project
+
+npm init -y
+npm install @cucumber/cucumber playwright chai
+
+npm install --save-dev @cucumber/cucumber playwright cucumber-html-reporter
+
+npm install cucumber-html-reporter --save-dev
+
+for JSON report
+npx cucumber-js --format json:reports/cucumber_report.json
+npx cucumber-js --tags "@yourtag"
+
+npm run test:report
